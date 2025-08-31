@@ -4,8 +4,8 @@ import time
 class RashifalPage:
     def __init__(self, driver):
         self.driver = driver
-
+        self.rashifal_tab = self.driver.find_element(By.XPATH, '//*[@id="nav"]/li[9]/a' )
     def click_rashifal(self):
-        rashifal_tab = self.driver.find_element(By.ID, "rashifal-tab")
-        rashifal_tab.click()
+
+        self.rashifal_tab.click()
         time.sleep(5)  
